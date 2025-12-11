@@ -8,3 +8,4 @@ Created by Leah Parparov for ECE 287 @ Miami University (Fall 2025)
 # Minesweeper
 ## History of the game
 ## Problem
+### Specifications
