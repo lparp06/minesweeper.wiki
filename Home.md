@@ -1,9 +1,5 @@
 Created by Leah Parparov for ECE 287 @ Miami University (Fall 2025)
 
-# Table of Contents
-1. [Minesweeper](#Minesweeper)
-2. [History of the Game](#History-of-the-game)
-3. [High-Level Problem and Background Info](#High-level-problem-and-background-info)
 # Minesweeper
 ## High-Level Description of Problem
 The goal of this project was to implement the classic puzzle game Minesweeper on an FPGA platform. The problem involves designing hardware logic that can generate a minefield, handle user input, and enforce the rules of the game. The deliverable is a fully-functioning Minesweeper game rendered on screen and controlled by switches and keys.
