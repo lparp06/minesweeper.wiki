@@ -1,6 +1,4 @@
-# Specifications
 
-This game is built to run on an Altera DE2-115 FPGA board. It is written in Verilog and was synthesized in Quartus. 
 # Design Process
 
 I followed Dr. Jamieson's advice for building my project through the spiral model and constantly debugging my work by adding features on top of one another to ensure a successful project. In this section, I will detail the steps I took to build Minesweeper on the FPGA.
@@ -31,3 +29,7 @@ Once I (finally) got the flood fill to work, I moved onto building a module that
 
 ### 9. Aesthetics
 Once I got the entire game to work, I started working on the aesthetics of the game. I created start and two end screens (one for a win, and one for a loss). I also changed the colors representing adjacency numbers to the actual numbers. 
+
+# Specifications
+
+This game is built to run on an Altera DE2-115 FPGA board. It is written in Verilog and was synthesized in Quartus. 
