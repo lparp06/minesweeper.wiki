@@ -1,0 +1,6 @@
+I tried to cover as much as possible to replicate Google Minesweeper, and I'm incredibly proud of what I've achieved. However, there are definitely improvements to be made.
+* Very rarely, the first tile uncovered has an adjacency number associated with it. I'm not sure if it's a math error I made or an issue with timing capabilities, but I would definitely want to look into why this happens.
+* I would love to see difficulty levels added to this! It shouldn't be difficult: in `minesweeper.v`, associate 3 switches with 3 different numbers of mines/tiles, and send the user's selection to `game_controller.v`.
+* No matter what I tried (I genuinely think this is an issue with the board rather than my logic) the flagger is glitchy (as you can see in my video demonstration) - I would want to try and implement a debouncer to help with this issue, but I ran out of time. One of my classmates had the idea of using a switch to have the keys alternate between cursor and flagger/reveal capabilities, and I would want to see if that would make a difference.
+* Some graphics/UI development: a real flag design instead of an orange tile, having flood-filled tiles reveal one-by-one, 'prettier' start/end screens, etc 
+* I was inspired by a different classmate: having an auto reveal button - totally didn't think of adding it and it would be a cool feature!
