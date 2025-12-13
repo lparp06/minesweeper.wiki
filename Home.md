@@ -16,5 +16,6 @@ The rules of the game:
 3. Empty tiles trigger an automatic reveal of neighboring tiles until there are no more adjacent tiles. 
 4. Users can right-click a tile to flag it if they believe it is a mine. 
 5. The game is won when all non-mine tiles are revealed and lost when the user reveals a mine. 
-\ 
+
+\
 In order to implement the game of Minesweeper in hardware, I had to translate these rules into several modules that interacted with one another to ensure correct game logic while meeting the time and resource constraints of the FPGA.
